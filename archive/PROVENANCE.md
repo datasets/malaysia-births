@@ -23,7 +23,7 @@ JPN is the National Registration Department. The groups are Malay, other Bumiput
 
 ## Cross-checks
 
-- The Department of Statistics' release Vital Statistics, Malaysia, 2025 (https://www.dosm.gov.my/portal-main/release-content/vital-statistics-malaysia-2025) gives Chinese births of 44,818 in 2023 and 44,914 in 2024, Malay 305,494 and 272,718, and Indian 20,064 and 17,914: the same as the yearly table. Press reports of a lower 2024 figure for Chinese births used early quarterly counts.
+- The Department of Statistics' release Vital Statistics, Malaysia, 2025 (https://www.dosm.gov.my/portal-main/release-content/vital-statistics-malaysia-2025) gives Chinese births of 44,818 in 2023 and 44,914 in 2024, Malay 305,494 and 272,718, and Indian 20,064 and 17,914: the same as the yearly table. Press reports in 2025 gave lower Chinese figures for 2024, apparently from early quarterly counts.
 - The 2026 release gives 396,175 births in 2025, 8.6% of them Chinese: the same as the table.
 - The 2014 release gave 511,865 births for 2014 as "preliminary which does not include late registration"; the table now has 528,612.
 - No official Malaysian statement of a reason for the Dragon-year pattern was found, so none is given.

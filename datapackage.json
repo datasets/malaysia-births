@@ -1,7 +1,7 @@
 {
   "name": "malaysia-births",
   "title": "Malaysia Births by Ethnic Group and Day",
-  "description": "Chinese births in Malaysia fell by about a quarter in 2025, the year after the Year of the Dragon, just as they fell by a fifth after the Dragon years of 2000 and 2012. Births by ethnic group and sex every year since 2000, and on every day from 1920 to July 2023.",
+  "description": "Chinese births in Malaysia fell by about a quarter in 2025, the year after the Year of the Dragon, having fallen by about a fifth after the Dragon years of 2000 and 2012. Births by ethnic group and sex every year since 2000, and on every day from 1920 to July 2023.",
   "keywords": [
     "malaysia births",
     "malaysia birth rate",
@@ -254,7 +254,7 @@
             "scale": {
               "nice": false,
               "zero": false,
-              "padding": 14
+              "padding": 24
             }
           },
           "y": {

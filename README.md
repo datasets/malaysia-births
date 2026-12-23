@@ -4,7 +4,7 @@ Fewer Chinese babies are born in Malaysia in the year after a Year of the Dragon
 
 - **The three steepest falls in Chinese births since 2000 all came straight after a Dragon year.** Malay births fell by 5%, 1% and 2% in those years, and Indian births by 7%, 6% and 4%.
 - **The 2024 Dragon year looked flat, but it stood out.** Chinese births held at about 45,000 while Malay and Indian births each fell by 11%. They were 14% above the average of the years either side, close to the 17% of 2012.
-- **Dates with matching numbers draw more births.** On 8 August 2008 (8/8/08) about 2,100 babies were born, 44% more than usual for a Friday. The six days furthest above normal since 2000 are 8/8/08, 11/11/11, 22/2/22, 12/12/12, 9/9/09 and 20/2/20.
+- **Some dates with matching numbers draw many more births.** On 8 August 2008 (8/8/08) about 2,100 babies were born, 44% more than usual for a Friday. The six days furthest above normal since 2000 are 8/8/08, 11/11/11, 22/2/22, 12/12/12, 9/9/09 and 20/2/20.
 
 ## Data
 
@@ -16,9 +16,9 @@ Fewer Chinese babies are born in Malaysia in the year after a Year of the Dragon
 
 - **The figures do not say why births rise or fall.** Dragon years began on 5 February 2000, 23 January 2012 and 10 February 2024, so calendar years match them only roughly.
 - **Early daily figures are far too low.** They count only births that were registered: 39,000 for all of 1920. Up to 1945 the file has about 2,400 births on an average 31 December and 260 on other days, a sign that many birthdays were estimated. 1 January stands out in the same way until the late 1980s.
-- **The two sources differ.** Daily births add up to 2% to 5% more than the yearly table in 2000 to 2022. Neither source explains the gap.
-- **Ethnic groups are the statistics department's own.** Other citizens and non-citizens are blank from 2023, so the named groups no longer add up to the total.
-- **Figures can change.** The department says it will revise 2010 to 2019, and it raised its first figure for 2014 by 3%.
+- **The two sources differ.** Daily births add up to 2% to 5% more than the yearly table in 2000 to 2022. Neither explains the gap.
+- **Ethnic groups are the statistics department's own.** Figures for other citizens and non-citizens are blank from 2023, so the named groups no longer add up to the total.
+- **Figures can change.** The department plans to revise 2010 to 2019, and raised its first count for 2014 by 3%.
 
 ## Source and licence
 
@@ -28,4 +28,4 @@ See also [births in Japan and the Fire Horse years](https://datahub.io/core/japa
 
 ## Upkeep
 
-Updated annually. The yearly table gains a year each October; a job checks monthly, runs `python3 scripts/build.py` and saves the result if it passes a data check. The daily file has stopped at 31 July 2023, with no next update announced. If it resumes, the same job adds the new days. Figures quoted here use the data published in October 2026.
+Updated annually. The yearly table gains a year each October; a job checks monthly and saves the result if it passes a data check. The daily file stopped at 31 July 2023; if it resumes, the same job adds the new days. Figures quoted here use the data published in October 2026.
