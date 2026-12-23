@@ -1,4 +1,4 @@
-Fewer Chinese babies are born in Malaysia in the year after a Year of the Dragon. Births fell by about a fifth in 2001 and again in 2013, and by about a quarter in 2025, to 34,000. This dataset has births by ethnic group and sex every year since 2000, and births on every day from January 1920 to July 2023.
+Chinese births in Malaysia fell sharply after each of the last three Years of the Dragon: by about a fifth in 2001 and again in 2013, and by about a quarter in 2025, to 34,000. They were falling anyway, by 70% since 2000, but usually by only a few per cent a year. This dataset has births by ethnic group and sex every year since 2000, and births on every day from January 1920 to July 2023.
 
 ## What stands out
 
@@ -15,10 +15,11 @@ Fewer Chinese babies are born in Malaysia in the year after a Year of the Dragon
 ## Caveats
 
 - **The figures do not say why births rise or fall.** Dragon years began on 5 February 2000, 23 January 2012 and 10 February 2024, so calendar years match them only roughly.
-- **Early daily figures are far too low.** They count only births that were registered: 39,000 for all of 1920. Up to 1945 the file has about 2,400 births on an average 31 December and 260 on other days, a sign that many birthdays were estimated. 1 January stands out in the same way until the late 1980s.
+- **Early daily figures are far too low.** They count only births that were registered: 39,000 for all of 1920. Up to 1945 the file has about 2,400 births on an average 31 December and 260 on other days, a sign that many birthdays were estimated. 1 January stands out in the same way until the late 1980s, and 31 December, less strongly, after 1945.
 - **The two sources differ.** Daily births add up to 2% to 5% more than the yearly table in 2000 to 2022. Neither explains the gap.
 - **Ethnic groups are the statistics department's own.** Figures for other citizens and non-citizens are blank from 2023, so the named groups no longer add up to the total.
-- **Figures can change.** The department plans to revise 2010 to 2019, and raised its first count for 2014 by 3%.
+- **Do not compare birth rates across 2020.** From 2020 they use the population counted in the 2020 census; those for 2010 to 2019 still use the 2010 census and are due to be revised.
+- **Counts can change too.** The department raised its first count for 2014 by 3%.
 
 ## Source and licence
 

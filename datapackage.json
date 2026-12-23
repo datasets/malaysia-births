@@ -116,7 +116,7 @@
           {
             "name": "birth_rate",
             "type": "number",
-            "description": "Live births per 1,000 people of the same ethnic group and sex, as published."
+            "description": "Live births per 1,000 people of the same ethnic group and sex, as published. There is a break between 2019 and 2020: from 2020 the population comes from the 2020 census, before that from the 2010 census."
           }
         ]
       }
