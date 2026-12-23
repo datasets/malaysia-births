@@ -1,0 +1,541 @@
+{
+  "name": "malaysia-births",
+  "title": "Malaysia Births by Ethnic Group and Day",
+  "description": "Chinese births in Malaysia fell by about a quarter in 2025, the year after the Year of the Dragon, just as they fell by a fifth after the Dragon years of 2000 and 2012. Births by ethnic group and sex every year since 2000, and on every day from 1920 to July 2023.",
+  "keywords": [
+    "malaysia births",
+    "malaysia birth rate",
+    "malaysia births by ethnic group",
+    "year of the dragon births",
+    "dragon babies",
+    "births by day",
+    "chinese malaysian birth rate",
+    "malaysia population statistics"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Statistics Malaysia and National Registration Department, Annual Live Births by Sex & Ethnic Group",
+      "path": "https://data.gov.my/data-catalogue/births_annual_sex_ethnic"
+    },
+    {
+      "title": "National Registration Department, Daily Live Births",
+      "path": "https://data.gov.my/data-catalogue/births"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "maxLagDays": 430,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "births-by-ethnic-group": {
+          "key": [
+            "year",
+            "ethnic_group",
+            "sex"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0,
+          "minRows": 546
+        },
+        "births-daily": {
+          "key": "date",
+          "dateField": "date",
+          "maxKeyLoss": 0,
+          "minRows": 37833
+        },
+        "same-number-dates": {
+          "key": "date",
+          "maxKeyLoss": 0,
+          "minRows": 12
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "births-by-ethnic-group",
+      "path": "data/births-by-ethnic-group.csv",
+      "title": "Births in Malaysia by ethnic group and sex every year since 2000",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "ethnic_group",
+          "sex"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "ethnic_group",
+            "type": "string",
+            "description": "Ethnic group as defined by the Department of Statistics Malaysia. All is every birth, including groups whose own figures are blank.",
+            "constraints": {
+              "enum": [
+                "All",
+                "Malay",
+                "Other Bumiputera",
+                "Chinese",
+                "Indian",
+                "Other citizens",
+                "Non-citizens"
+              ]
+            }
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Sex of the child, or Total for both.",
+            "constraints": {
+              "enum": [
+                "Total",
+                "Male",
+                "Female"
+              ]
+            }
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "Live births registered in Malaysia. Blank for Other citizens and Non-citizens from 2023, when the source stopped giving them separately."
+          },
+          {
+            "name": "birth_rate",
+            "type": "number",
+            "description": "Live births per 1,000 people of the same ethnic group and sex, as published."
+          }
+        ]
+      }
+    },
+    {
+      "name": "births-daily",
+      "path": "data/births-daily.csv",
+      "title": "Births in Malaysia on every day from 1 January 1920",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of birth, not the date the birth was registered."
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "People born on that day whose birth is registered with the National Registration Department. Far too low in the early decades."
+          }
+        ]
+      }
+    },
+    {
+      "name": "same-number-dates",
+      "path": "data/same-number-dates.csv",
+      "title": "Births on dates with matching day, month and year, 1/1/01 to 12/12/12",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of birth."
+          },
+          {
+            "name": "short_date",
+            "type": "string",
+            "description": "The date as day/month/two-digit year."
+          },
+          {
+            "name": "weekday",
+            "type": "string",
+            "description": "Day of the week."
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "Births on that day."
+          },
+          {
+            "name": "usual_births",
+            "type": "number",
+            "description": "Median births on the same weekday in the six weeks before and the six weeks after. Calculated by DataHub."
+          },
+          {
+            "name": "percent_above_usual",
+            "type": "number",
+            "description": "How far births were above the usual number, in percent (negative when below). Calculated by DataHub."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "chinese-births-dragon-years",
+      "title": "Chinese births in Malaysia fell by 19% to 24% after each Dragon year since 2000",
+      "description": "Chinese births in Malaysia each year. The Years of the Dragon, which start in late January or February, are marked, with the change in the year after.",
+      "resources": [
+        "births-by-ethnic-group"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": "datum.ethnic_group == 'Chinese' && datum.sex == 'Total'"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.births)",
+            "as": "n"
+          },
+          {
+            "calculate": "(datum.yr - 2000) % 12 == 0",
+            "as": "dragon"
+          },
+          {
+            "calculate": "['Dragon year', datum.yr + ': ' + format(round(datum.n / 1000) * 1000, ',')]",
+            "as": "label"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "n",
+                "as": "before"
+              }
+            ],
+            "sort": [
+              {
+                "field": "yr"
+              }
+            ]
+          },
+          {
+            "calculate": "'−' + round((1 - datum.n / datum.before) * 100) + '%'",
+            "as": "drop"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "axis": {
+              "title": "Year",
+              "format": "d",
+              "tickMinStep": 1,
+              "grid": false
+            },
+            "scale": {
+              "nice": false,
+              "zero": false,
+              "padding": 14
+            }
+          },
+          "y": {
+            "field": "n",
+            "type": "quantitative",
+            "axis": {
+              "title": "Chinese births a year",
+              "format": ",d",
+              "tickCount": 6
+            },
+            "scale": {
+              "domainMin": 0,
+              "domainMax": 130000
+            }
+          }
+        },
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.dragon"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "color": "#8b929d",
+              "strokeDash": [
+                4,
+                4
+              ],
+              "strokeWidth": 1
+            },
+            "encoding": {
+              "y": {
+                "datum": 0
+              },
+              "y2": {
+                "field": "n"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2.2
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.dragon"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "color": "#111827",
+              "size": 70,
+              "opacity": 1
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2000"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "dy": -10,
+              "fontSize": 12,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2012"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": 0,
+              "dy": -26,
+              "fontSize": 12,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2024"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": 14,
+              "dy": -26,
+              "fontSize": 12,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "(datum.yr - 2000) % 12 == 1 && datum.n < datum.before"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": 18,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "drop"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "opacity": 0,
+              "size": 250
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "n",
+                  "title": "Chinese births",
+                  "format": ",d"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "same-number-dates",
+      "title": "Over 40% more babies than usual were born in Malaysia on 8/8/08 and 11/11/11",
+      "description": "Births on dates with matching day, month and year, compared with the same weekday in the weeks around them.",
+      "resources": [
+        "same-number-dates"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.percent_above_usual)",
+            "as": "pct"
+          },
+          {
+            "calculate": "toNumber(datum.births)",
+            "as": "n"
+          },
+          {
+            "calculate": "toNumber(datum.usual_births)",
+            "as": "u"
+          },
+          {
+            "calculate": "(round(datum.pct) > 0 ? '+' : round(datum.pct) < 0 ? '−' : '') + abs(round(datum.pct)) + '%'",
+            "as": "label"
+          },
+          {
+            "calculate": "max(datum.pct, 0)",
+            "as": "top"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "short_date",
+            "type": "nominal",
+            "sort": null,
+            "axis": {
+              "title": "Date (day/month/year)",
+              "labelAngle": 0,
+              "labelOverlap": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "pct",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Births above usual for that weekday (%)",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "domain": [
+                    -10,
+                    50
+                  ],
+                  "nice": false
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "short_date",
+                  "title": "Date"
+                },
+                {
+                  "field": "weekday",
+                  "title": "Weekday"
+                },
+                {
+                  "field": "n",
+                  "title": "Births",
+                  "format": ",d"
+                },
+                {
+                  "field": "u",
+                  "title": "Usual births",
+                  "format": ",.0f"
+                },
+                {
+                  "field": "pct",
+                  "title": "Above usual (%)",
+                  "format": ".0f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "dy": -8,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "top",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+year,ethnic_group,sex,births,birth_rate
+2000,All,Total,537853,22.9
+2000,All,Male,277402,23.2
+2000,All,Female,260451,22.6
+2000,Malay,Total,303782,25.8
+2000,Malay,Male,156352,26.3
+2000,Malay,Female,147430,25.2
+2000,Other Bumiputera,Total,60498,23.6
+2000,Other Bumiputera,Male,31132,24.0
+2000,Other Bumiputera,Female,29366,23.2
+2000,Chinese,Total,115429,20.0
+2000,Chinese,Male,59829,20.3
+2000,Chinese,Female,55600,19.8
+2000,Indian,Total,35329,20.8
+2000,Indian,Male,18146,21.3
+2000,Indian,Female,17183,20.3
+2000,Other citizens,Total,11774,42.9
+2000,Other citizens,Male,6112,44.3
+2000,Other citizens,Female,5662,41.4
+2000,Non-citizens,Total,11041,7.8
+2000,Non-citizens,Male,5831,7.3
+2000,Non-citizens,Female,5210,8.4
+2001,All,Total,505479,21.0
+2001,All,Male,261051,21.3
+2001,All,Female,244428,20.8
+2001,Malay,Total,288828,24.0
+2001,Malay,Male,149128,24.6
+2001,Malay,Female,139700,23.4
+2001,Other Bumiputera,Total,59867,22.7
+2001,Other Bumiputera,Male,30995,23.3
+2001,Other Bumiputera,Female,28872,22.2
+2001,Chinese,Total,94035,16.1
+2001,Chinese,Male,48845,16.3
+2001,Chinese,Female,45190,15.8
+2001,Indian,Total,32947,19.1
+2001,Indian,Male,16668,19.3
+2001,Indian,Female,16279,19.0
+2001,Other citizens,Total,11731,42.5
+2001,Other citizens,Male,6122,44.1
+2001,Other citizens,Female,5609,40.9
+2001,Non-citizens,Total,18071,12.0
+2001,Non-citizens,Male,9293,10.8
+2001,Non-citizens,Female,8778,13.5
+2002,All,Total,494538,20.2
+2002,All,Male,255785,20.4
+2002,All,Female,238753,19.9
+2002,Malay,Total,284038,23.1
+2002,Malay,Male,146738,23.7
+2002,Malay,Female,137300,22.5
+2002,Other Bumiputera,Total,59373,22.0
+2002,Other Bumiputera,Male,30844,22.6
+2002,Other Bumiputera,Female,28529,21.4
+2002,Chinese,Total,97712,16.5
+2002,Chinese,Male,50724,16.7
+2002,Chinese,Female,46988,16.3
+2002,Indian,Total,32610,18.7
+2002,Indian,Male,16782,19.1
+2002,Indian,Female,15828,18.2
+2002,Other citizens,Total,9064,32.8
+2002,Other citizens,Male,4679,33.6
+2002,Other citizens,Female,4385,32.0
+2002,Non-citizens,Total,11741,7.3
+2002,Non-citizens,Male,6018,6.5
+2002,Non-citizens,Female,5723,8.4
+2003,All,Total,481399,19.2
+2003,All,Male,248962,19.4
+2003,All,Female,232437,19.0
+2003,Malay,Total,278699,22.2
+2003,Malay,Male,143938,22.8
+2003,Malay,Female,134761,21.7
+2003,Other Bumiputera,Total,58596,21.1
+2003,Other Bumiputera,Male,30411,21.7
+2003,Other Bumiputera,Female,28185,20.6
+2003,Chinese,Total,91828,15.3
+2003,Chinese,Male,47739,15.5
+2003,Chinese,Female,44089,15.1
+2003,Indian,Total,31444,17.7
+2003,Indian,Male,16080,18.1
+2003,Indian,Female,15364,17.4
+2003,Other citizens,Total,12228,44.1
+2003,Other citizens,Male,6351,45.4
+2003,Other citizens,Female,5877,42.9
+2003,Non-citizens,Total,8604,5.1
+2003,Non-citizens,Male,4443,4.5
+2003,Non-citizens,Female,4161,5.9
+2004,All,Total,481800,18.9
+2004,All,Male,248817,19.0
+2004,All,Female,232983,18.7
+2004,Malay,Total,278311,21.8
+2004,Malay,Male,143596,22.3
+2004,Malay,Female,134715,21.2
+2004,Other Bumiputera,Total,59916,21.1
+2004,Other Bumiputera,Male,31055,21.6
+2004,Other Bumiputera,Female,28861,20.5
+2004,Chinese,Total,89239,14.7
+2004,Chinese,Male,46294,14.9
+2004,Chinese,Female,42945,14.6
+2004,Indian,Total,30820,17.2
+2004,Indian,Male,15712,17.4
+2004,Indian,Female,15108,16.9
+2004,Other citizens,Total,12899,46.5
+2004,Other citizens,Male,6729,48.0
+2004,Other citizens,Female,6170,45.0
+2004,Non-citizens,Total,10615,6.0
+2004,Non-citizens,Male,5431,5.2
+2004,Non-citizens,Female,5184,7.0
+2005,All,Total,474473,18.2
+2005,All,Male,244875,18.3
+2005,All,Female,229598,18.1
+2005,Malay,Total,273364,21.0
+2005,Malay,Male,141155,21.5
+2005,Malay,Female,132209,20.5
+2005,Other Bumiputera,Total,60498,20.7
+2005,Other Bumiputera,Male,31221,21.1
+2005,Other Bumiputera,Female,29277,20.3
+2005,Chinese,Total,88577,14.5
+2005,Chinese,Male,45751,14.5
+2005,Chinese,Female,42826,14.4
+2005,Indian,Total,29326,16.1
+2005,Indian,Male,15052,16.5
+2005,Indian,Female,14274,15.7
+2005,Other citizens,Total,11831,42.6
+2005,Other citizens,Male,6128,43.6
+2005,Other citizens,Female,5703,41.7
+2005,Non-citizens,Total,10877,5.8
+2005,Non-citizens,Male,5568,5.0
+2005,Non-citizens,Female,5309,6.9
+2006,All,Total,472698,17.8
+2006,All,Male,244758,18.0
+2006,All,Female,227940,17.6
+2006,Malay,Total,273358,20.6
+2006,Malay,Male,141117,21.1
+2006,Malay,Female,132241,20.1
+2006,Other Bumiputera,Total,60267,20.1
+2006,Other Bumiputera,Male,31251,20.5
+2006,Other Bumiputera,Female,29016,19.6
+2006,Chinese,Total,86195,13.9
+2006,Chinese,Male,45031,14.1
+2006,Chinese,Female,41164,13.7
+2006,Indian,Total,28695,15.6
+2006,Indian,Male,14721,15.9
+2006,Indian,Female,13974,15.2
+2006,Other citizens,Total,11691,42.0
+2006,Other citizens,Male,6061,42.9
+2006,Other citizens,Female,5630,41.1
+2006,Non-citizens,Total,12492,6.4
+2006,Non-citizens,Male,6577,5.6
+2006,Non-citizens,Female,5915,7.4
+2007,All,Total,479647,17.7
+2007,All,Male,247425,17.8
+2007,All,Female,232222,17.7
+2007,Malay,Total,277993,20.6
+2007,Malay,Male,143166,21.0
+2007,Malay,Female,134827,20.1
+2007,Other Bumiputera,Total,60287,19.5
+2007,Other Bumiputera,Male,31070,19.9
+2007,Other Bumiputera,Female,29217,19.2
+2007,Chinese,Total,86853,13.9
+2007,Chinese,Male,45067,14.0
+2007,Chinese,Female,41786,13.8
+2007,Indian,Total,29086,15.6
+2007,Indian,Male,14957,16.0
+2007,Indian,Female,14129,15.2
+2007,Other citizens,Total,11291,40.5
+2007,Other citizens,Male,5895,41.5
+2007,Other citizens,Female,5396,39.4
+2007,Non-citizens,Total,14137,6.9
+2007,Non-citizens,Male,7270,5.9
+2007,Non-citizens,Female,6867,8.3
+2008,All,Total,493203,17.9
+2008,All,Male,255076,18.0
+2008,All,Female,238127,17.8
+2008,Malay,Total,287827,20.9
+2008,Malay,Male,148714,21.4
+2008,Malay,Female,139113,20.4
+2008,Other Bumiputera,Total,63395,20.0
+2008,Other Bumiputera,Male,33088,20.6
+2008,Other Bumiputera,Female,30307,19.4
+2008,Chinese,Total,85567,13.6
+2008,Chinese,Male,44262,13.6
+2008,Chinese,Female,41305,13.5
+2008,Indian,Total,28683,15.2
+2008,Indian,Male,14625,15.5
+2008,Indian,Female,14058,15.0
+2008,Other citizens,Total,11377,40.5
+2008,Other citizens,Male,5824,40.7
+2008,Other citizens,Female,5553,40.4
+2008,Non-citizens,Total,16354,7.6
+2008,Non-citizens,Male,8563,6.6
+2008,Non-citizens,Female,7791,9.2
+2009,All,Total,501644,17.9
+2009,All,Male,258783,17.9
+2009,All,Female,242861,17.8
+2009,Malay,Total,301649,21.5
+2009,Malay,Male,155634,22.0
+2009,Malay,Female,146015,21.0
+2009,Other Bumiputera,Total,65581,20.1
+2009,Other Bumiputera,Male,33860,20.5
+2009,Other Bumiputera,Female,31721,19.7
+2009,Chinese,Total,81079,12.7
+2009,Chinese,Male,41663,12.7
+2009,Chinese,Female,39416,12.8
+2009,Indian,Total,27600,14.5
+2009,Indian,Male,14131,14.8
+2009,Indian,Female,13469,14.2
+2009,Other citizens,Total,7555,27.2
+2009,Other citizens,Male,3961,27.9
+2009,Other citizens,Female,3594,26.4
+2009,Non-citizens,Total,18180,8.1
+2009,Non-citizens,Male,9534,7.0
+2009,Non-citizens,Female,8646,9.8
+2010,All,Total,491239,17.2
+2010,All,Male,253718,17.2
+2010,All,Female,237521,17.1
+2010,Malay,Total,294234,20.5
+2010,Malay,Male,152096,21.1
+2010,Malay,Female,142138,20.0
+2010,Other Bumiputera,Total,64510,19.2
+2010,Other Bumiputera,Male,33190,19.5
+2010,Other Bumiputera,Female,31320,18.9
+2010,Chinese,Total,74068,11.5
+2010,Chinese,Male,38503,11.6
+2010,Chinese,Female,35565,11.4
+2010,Indian,Total,27556,14.3
+2010,Indian,Male,14019,14.5
+2010,Indian,Female,13537,14.1
+2010,Other citizens,Total,10708,46.2
+2010,Other citizens,Male,5517,46.4
+2010,Other citizens,Female,5191,45.9
+2010,Non-citizens,Total,20163,8.7
+2010,Non-citizens,Male,10393,7.3
+2010,Non-citizens,Female,9770,10.8
+2011,All,Total,511594,17.6
+2011,All,Male,264427,17.7
+2011,All,Female,247167,17.6
+2011,Malay,Total,311305,21.4
+2011,Malay,Male,160852,21.9
+2011,Malay,Female,150453,20.8
+2011,Other Bumiputera,Total,67429,19.8
+2011,Other Bumiputera,Male,34782,20.1
+2011,Other Bumiputera,Female,32647,19.4
+2011,Chinese,Total,76642,11.8
+2011,Chinese,Male,39767,11.9
+2011,Chinese,Female,36875,11.8
+2011,Indian,Total,26823,13.8
+2011,Indian,Male,13711,14.1
+2011,Indian,Female,13112,13.6
+2011,Other citizens,Total,9188,38.0
+2011,Other citizens,Male,4797,38.7
+2011,Other citizens,Female,4391,37.2
+2011,Non-citizens,Total,20207,8.3
+2011,Non-citizens,Male,10518,7.1
+2011,Non-citizens,Female,9689,10.2
+2012,All,Total,526012,17.8
+2012,All,Male,272193,17.9
+2012,All,Female,253819,17.8
+2012,Malay,Total,314936,21.3
+2012,Malay,Male,162779,21.9
+2012,Malay,Female,152157,20.7
+2012,Other Bumiputera,Total,68631,19.8
+2012,Other Bumiputera,Male,35629,20.3
+2012,Other Bumiputera,Female,33002,19.3
+2012,Chinese,Total,85419,13.1
+2012,Chinese,Male,44342,13.2
+2012,Chinese,Female,41077,13.0
+2012,Indian,Total,25840,13.2
+2012,Indian,Male,13214,13.5
+2012,Indian,Female,12626,13.0
+2012,Other citizens,Total,8655,34.7
+2012,Other citizens,Male,4554,35.7
+2012,Other citizens,Female,4101,33.8
+2012,Non-citizens,Total,22531,8.8
+2012,Non-citizens,Male,11675,7.5
+2012,Non-citizens,Female,10856,10.9
+2013,All,Total,503914,16.7
+2013,All,Male,260725,16.7
+2013,All,Female,243189,16.6
+2013,Malay,Total,312237,20.8
+2013,Malay,Male,161490,21.3
+2013,Malay,Female,150747,20.2
+2013,Other Bumiputera,Total,66129,18.7
+2013,Other Bumiputera,Male,34442,19.3
+2013,Other Bumiputera,Female,31687,18.2
+2013,Chinese,Total,69561,10.6
+2013,Chinese,Male,35918,10.6
+2013,Chinese,Female,33643,10.6
+2013,Indian,Total,24378,12.4
+2013,Indian,Male,12418,12.6
+2013,Indian,Female,11960,12.2
+2013,Other citizens,Total,8351,32.5
+2013,Other citizens,Male,4383,33.3
+2013,Other citizens,Female,3968,31.6
+2013,Non-citizens,Total,23258,8.1
+2013,Non-citizens,Male,12074,6.8
+2013,Non-citizens,Female,11184,9.9
+2014,All,Total,528612,17.2
+2014,All,Male,273139,17.2
+2014,All,Female,255473,17.2
+2014,Malay,Total,330521,21.6
+2014,Malay,Male,170772,22.2
+2014,Malay,Female,159749,21.1
+2014,Other Bumiputera,Total,67428,18.8
+2014,Other Bumiputera,Male,34783,19.2
+2014,Other Bumiputera,Female,32645,18.5
+2014,Chinese,Total,73887,11.2
+2014,Chinese,Male,38197,11.3
+2014,Chinese,Female,35690,11.2
+2014,Indian,Total,24301,12.3
+2014,Indian,Male,12525,12.7
+2014,Indian,Female,11776,11.9
+2014,Other citizens,Total,8225,31.0
+2014,Other citizens,Male,4270,31.4
+2014,Other citizens,Female,3955,30.6
+2014,Non-citizens,Total,24250,8.1
+2014,Non-citizens,Male,12592,6.8
+2014,Non-citizens,Female,11658,10.0
+2015,All,Total,521136,16.7
+2015,All,Male,269255,16.7
+2015,All,Female,251881,16.7
+2015,Malay,Total,333226,21.4
+2015,Malay,Male,171964,22.0
+2015,Malay,Female,161262,20.9
+2015,Other Bumiputera,Total,66050,18.2
+2015,Other Bumiputera,Male,34257,18.6
+2015,Other Bumiputera,Female,31793,17.7
+2015,Chinese,Total,69985,10.6
+2015,Chinese,Male,36354,10.7
+2015,Chinese,Female,33631,10.5
+2015,Indian,Total,23224,11.7
+2015,Indian,Male,11886,12.0
+2015,Indian,Female,11338,11.4
+2015,Other citizens,Total,8073,29.7
+2015,Other citizens,Male,4191,30.0
+2015,Other citizens,Female,3882,29.3
+2015,Non-citizens,Total,20578,6.6
+2015,Non-citizens,Male,10603,5.5
+2015,Non-citizens,Female,9975,8.2
+2016,All,Total,508203,16.1
+2016,All,Male,262755,16.1
+2016,All,Female,245448,16.1
+2016,Malay,Total,331637,21.0
+2016,Malay,Male,171629,21.6
+2016,Malay,Female,160008,20.4
+2016,Other Bumiputera,Total,63977,17.3
+2016,Other Bumiputera,Male,33207,17.8
+2016,Other Bumiputera,Female,30770,16.9
+2016,Chinese,Total,65574,9.9
+2016,Chinese,Male,33658,9.9
+2016,Chinese,Female,31916,9.9
+2016,Indian,Total,22055,11.1
+2016,Indian,Male,11313,11.4
+2016,Indian,Female,10742,10.7
+2016,Other citizens,Total,7767,27.7
+2016,Other citizens,Male,4041,28.0
+2016,Other citizens,Female,3726,27.3
+2016,Non-citizens,Total,17193,5.3
+2016,Non-citizens,Male,8907,4.5
+2016,Non-citizens,Female,8286,6.6
+2017,All,Total,508685,15.9
+2017,All,Male,262575,15.9
+2017,All,Female,246110,15.9
+2017,Malay,Total,335964,20.9
+2017,Malay,Male,173323,21.5
+2017,Malay,Female,162641,20.4
+2017,Other Bumiputera,Total,64183,17.2
+2017,Other Bumiputera,Male,33122,17.5
+2017,Other Bumiputera,Female,31061,16.9
+2017,Chinese,Total,62094,9.3
+2017,Chinese,Male,32181,9.4
+2017,Chinese,Female,29913,9.2
+2017,Indian,Total,21973,11.0
+2017,Indian,Male,11277,11.3
+2017,Indian,Female,10696,10.6
+2017,Other citizens,Total,7752,26.9
+2017,Other citizens,Male,4020,27.2
+2017,Other citizens,Female,3732,26.6
+2017,Non-citizens,Total,16719,5.1
+2017,Non-citizens,Male,8652,4.3
+2017,Non-citizens,Female,8067,6.3
+2018,All,Total,501945,15.5
+2018,All,Male,259582,15.5
+2018,All,Female,242363,15.5
+2018,Malay,Total,334304,20.5
+2018,Malay,Male,172959,21.1
+2018,Malay,Female,161345,19.9
+2018,Other Bumiputera,Total,64076,16.9
+2018,Other Bumiputera,Male,33180,17.3
+2018,Other Bumiputera,Female,30896,16.6
+2018,Chinese,Total,57766,8.6
+2018,Chinese,Male,29882,8.7
+2018,Chinese,Female,27884,8.6
+2018,Indian,Total,21586,10.7
+2018,Indian,Male,10886,10.9
+2018,Indian,Female,10700,10.6
+2018,Other citizens,Total,7544,25.7
+2018,Other citizens,Male,3948,26.2
+2018,Other citizens,Female,3596,25.1
+2018,Non-citizens,Total,16669,5.0
+2018,Non-citizens,Male,8727,4.3
+2018,Non-citizens,Female,7942,6.1
+2019,All,Total,489863,15.1
+2019,All,Male,253438,15.1
+2019,All,Female,236425,15.0
+2019,Malay,Total,322064,19.5
+2019,Malay,Male,166464,20.0
+2019,Malay,Female,155600,18.9
+2019,Other Bumiputera,Total,63627,16.6
+2019,Other Bumiputera,Male,33178,17.1
+2019,Other Bumiputera,Female,30449,16.1
+2019,Chinese,Total,58078,8.7
+2019,Chinese,Male,30187,8.8
+2019,Chinese,Female,27891,8.5
+2019,Indian,Total,20810,10.3
+2019,Indian,Male,10587,10.6
+2019,Indian,Female,10223,10.1
+2019,Other citizens,Total,7256,24.2
+2019,Other citizens,Male,3762,24.5
+2019,Other citizens,Female,3494,23.9
+2019,Non-citizens,Total,18028,5.7
+2019,Non-citizens,Male,9260,4.8
+2019,Non-citizens,Female,8768,7.2
+2020,All,Total,471504,14.5
+2020,All,Male,244314,14.4
+2020,All,Female,227190,14.7
+2020,Malay,Total,313103,18.5
+2020,Malay,Male,162248,18.9
+2020,Malay,Female,150855,18.1
+2020,Other Bumiputera,Total,61504,16.5
+2020,Other Bumiputera,Male,32009,17.0
+2020,Other Bumiputera,Female,29495,16.0
+2020,Chinese,Total,51287,7.4
+2020,Chinese,Male,26511,7.5
+2020,Chinese,Female,24776,7.3
+2020,Indian,Total,20458,10.2
+2020,Indian,Male,10502,10.4
+2020,Indian,Female,9956,10.0
+2020,Other citizens,Total,6894,32.0
+2020,Other citizens,Male,3512,30.1
+2020,Other citizens,Female,3382,34.2
+2020,Non-citizens,Total,18258,6.8
+2020,Non-citizens,Male,9532,5.1
+2020,Non-citizens,Female,8726,10.7
+2021,All,Total,439744,13.5
+2021,All,Male,226896,13.3
+2021,All,Female,212848,13.7
+2021,Malay,Total,304620,17.7
+2021,Malay,Male,157072,18.0
+2021,Malay,Female,147548,17.3
+2021,Other Bumiputera,Total,52520,14.4
+2021,Other Bumiputera,Male,27151,14.7
+2021,Other Bumiputera,Female,25369,14.0
+2021,Chinese,Total,43833,6.4
+2021,Chinese,Male,22726,6.5
+2021,Chinese,Female,21107,6.2
+2021,Indian,Total,17956,9.0
+2021,Indian,Male,9080,9.0
+2021,Indian,Female,8876,8.9
+2021,Other citizens,Total,5531,25.1
+2021,Other citizens,Male,2894,24.3
+2021,Other citizens,Female,2637,26.1
+2021,Non-citizens,Total,15284,6.0
+2021,Non-citizens,Male,7973,4.5
+2021,Non-citizens,Female,7311,9.4
+2022,All,Total,423124,12.9
+2022,All,Male,218345,12.8
+2022,All,Female,204779,13.1
+2022,Malay,Total,291353,16.7
+2022,Malay,Male,150331,17.0
+2022,Malay,Female,141022,16.4
+2022,Other Bumiputera,Total,52928,14.4
+2022,Other Bumiputera,Male,27463,14.8
+2022,Other Bumiputera,Female,25465,14.0
+2022,Chinese,Total,40249,5.9
+2022,Chinese,Male,20709,5.9
+2022,Chinese,Female,19540,5.8
+2022,Indian,Total,17439,8.7
+2022,Indian,Male,8921,8.9
+2022,Indian,Female,8518,8.6
+2022,Other citizens,Total,5443,24.4
+2022,Other citizens,Male,2821,23.5
+2022,Other citizens,Female,2622,25.6
+2022,Non-citizens,Total,15712,6.3
+2022,Non-citizens,Male,8100,4.7
+2022,Non-citizens,Female,7612,10.0
+2023,All,Total,455761,13.6
+2023,All,Male,235981,13.5
+2023,All,Female,219780,13.8
+2023,Malay,Total,305494,17.3
+2023,Malay,Male,158185,17.7
+2023,Malay,Female,147309,16.9
+2023,Other Bumiputera,Total,57608,15.5
+2023,Other Bumiputera,Male,29999,16.0
+2023,Other Bumiputera,Female,27609,15.0
+2023,Chinese,Total,44818,6.5
+2023,Chinese,Male,23216,6.6
+2023,Chinese,Female,21602,6.4
+2023,Indian,Total,20064,10.0
+2023,Indian,Male,10262,10.2
+2023,Indian,Female,9802,9.8
+2023,Other citizens,Total,,
+2023,Other citizens,Male,,
+2023,Other citizens,Female,,
+2023,Non-citizens,Total,,
+2023,Non-citizens,Male,,
+2023,Non-citizens,Female,,
+2024,All,Total,414918,12.2
+2024,All,Male,213919,12.0
+2024,All,Female,200999,12.4
+2024,Malay,Total,272718,15.3
+2024,Malay,Male,140793,15.6
+2024,Malay,Female,131925,15.0
+2024,Other Bumiputera,Total,51982,13.8
+2024,Other Bumiputera,Male,26677,14.1
+2024,Other Bumiputera,Female,25305,13.6
+2024,Chinese,Total,44914,6.5
+2024,Chinese,Male,23163,6.6
+2024,Chinese,Female,21751,6.5
+2024,Indian,Total,17914,8.9
+2024,Indian,Male,9090,9.0
+2024,Indian,Female,8824,8.8
+2024,Other citizens,Total,,
+2024,Other citizens,Male,,
+2024,Other citizens,Female,,
+2024,Non-citizens,Total,,
+2024,Non-citizens,Male,,
+2024,Non-citizens,Female,,
+2025,All,Total,396175,11.6
+2025,All,Male,204934,11.4
+2025,All,Female,191241,11.8
+2025,Malay,Total,267196,14.9
+2025,Malay,Male,137785,15.2
+2025,Malay,Female,129411,14.6
+2025,Other Bumiputera,Total,49930,13.2
+2025,Other Bumiputera,Male,26160,13.7
+2025,Other Bumiputera,Female,23770,12.7
+2025,Chinese,Total,34164,5.0
+2025,Chinese,Male,17922,5.2
+2025,Chinese,Female,16242,4.8
+2025,Indian,Total,17266,8.6
+2025,Indian,Male,8821,8.8
+2025,Indian,Female,8445,8.4
+2025,Other citizens,Total,,
+2025,Other citizens,Male,,
+2025,Other citizens,Female,,
+2025,Non-citizens,Total,,
+2025,Non-citizens,Male,,
+2025,Non-citizens,Female,,
