@@ -273,30 +273,6 @@
         },
         "layer": [
           {
-            "transform": [
-              {
-                "filter": "datum.dragon"
-              }
-            ],
-            "mark": {
-              "type": "rule",
-              "color": "#8b929d",
-              "strokeDash": [
-                4,
-                4
-              ],
-              "strokeWidth": 1
-            },
-            "encoding": {
-              "y": {
-                "datum": 0
-              },
-              "y2": {
-                "field": "n"
-              }
-            }
-          },
-          {
             "mark": {
               "type": "line",
               "color": "#111827",
@@ -369,7 +345,7 @@
               "type": "text",
               "align": "right",
               "dx": -8,
-              "dy": 42,
+              "dy": 34,
               "fontSize": 12,
               "fontWeight": 600,
               "color": "#111827"
@@ -384,18 +360,30 @@
             "transform": [
               {
                 "filter": "(datum.yr - 2000) % 12 == 1 && datum.n < datum.before"
+              },
+              {
+                "calculate": "[datum.drop, 'in ' + datum.yr]",
+                "as": "after"
               }
             ],
             "mark": {
               "type": "text",
-              "dy": 18,
-              "fontSize": 13,
-              "fontWeight": 600,
-              "color": "#111827"
+              "dy": {
+                "expr": "datum.yr > 2020 ? 76 : 12"
+              },
+              "fontSize": 12,
+              "fontWeight": 400,
+              "color": "#111827",
+              "align": {
+                "expr": "datum.yr > 2020 ? 'right' : 'left'"
+              },
+              "dx": {
+                "expr": "datum.yr > 2020 ? 12 : 8"
+              }
             },
             "encoding": {
               "text": {
-                "field": "drop"
+                "field": "after"
               }
             }
           },
