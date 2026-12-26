@@ -369,7 +369,7 @@
               "type": "text",
               "align": "right",
               "dx": -8,
-              "dy": 14,
+              "dy": 42,
               "fontSize": 12,
               "fontWeight": 600,
               "color": "#111827"
