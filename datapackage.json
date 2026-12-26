@@ -368,8 +368,8 @@
             "mark": {
               "type": "text",
               "align": "right",
-              "dx": 14,
-              "dy": -26,
+              "dx": -8,
+              "dy": 14,
               "fontSize": 12,
               "fontWeight": 600,
               "color": "#111827"
