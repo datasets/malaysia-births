@@ -344,7 +344,7 @@
             "mark": {
               "type": "text",
               "align": "right",
-              "dx": -8,
+              "dx": -22,
               "dy": 34,
               "fontSize": 12,
               "fontWeight": 600,
@@ -368,18 +368,12 @@
             ],
             "mark": {
               "type": "text",
-              "dy": {
-                "expr": "datum.yr > 2020 ? 76 : 12"
-              },
+              "dy": 24,
               "fontSize": 12,
               "fontWeight": 400,
               "color": "#111827",
-              "align": {
-                "expr": "datum.yr > 2020 ? 'right' : 'left'"
-              },
-              "dx": {
-                "expr": "datum.yr > 2020 ? 12 : 8"
-              }
+              "align": "center",
+              "dx": 0
             },
             "encoding": {
               "text": {
